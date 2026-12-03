@@ -31,7 +31,7 @@ document.querySelectorAll('a').forEach((link) => {
   });
 });
 
-document.querySelectorAll('.offer-card').forEach((card) => {
+document.querySelectorAll('.promotions .offer-card').forEach((card) => {
   const title = card.querySelector('h3')?.textContent.trim() || 'oferta';
   const price = card.querySelector('strong')?.textContent.trim() || '';
   const share = document.createElement('button');
@@ -62,7 +62,7 @@ document.querySelectorAll('.offer-card').forEach((card) => {
   card.querySelector('.offer-copy')?.appendChild(share);
 });
 
-document.querySelectorAll('.offer-copy a').forEach((link) => {
+document.querySelectorAll('.promotions .offer-copy a').forEach((link) => {
   const card = link.closest('.offer-card');
   const product = card?.querySelector('h3')?.textContent.trim() || 'oferta';
   const price = card?.querySelector('strong')?.textContent.trim() || '';
